@@ -32,7 +32,7 @@ MAX_RETRIES = 3
 # Identify the crawler honestly. Keep the contact URL in sync with the repo.
 USER_AGENT = (
     "egypt-data-jobs-research/1.0 "
-    "(+https://github.com/mustafa-mohamed-51151b252/egypt-data-jobs-market; educational project)"
+    "(+https://github.com/mustafa-mohamed-data/egypt-data-jobs-market; educational project)"
 )
 
 # --------------------------------------------------------------------------- #
