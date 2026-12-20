@@ -115,11 +115,10 @@ does not change anything downstream.
 ├── data/
 │   ├── raw/                   # Egypt extract + global skill baseline (committed)
 │   └── processed/             # jobs_clean.csv + job_skills.csv (committed)
-├── reports/
-│   ├── findings.md            # generated report
-│   ├── collection_log.json    # what the live scrapers actually got
-│   └── figures/*.png
-└── ملخص-المشروع.md             # Arabic summary of the whole project
+└── reports/
+    ├── findings.md            # generated report
+    ├── collection_log.json    # what the live scrapers actually got
+    └── figures/*.png
 ```
 
 ---
