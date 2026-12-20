@@ -1,0 +1,10 @@
+# data cache (231 MB public dataset) - re-created by run_pipeline.py
+data/cache/
+# raw live scrapes are not redistributed; the committed dataset lives in data/raw/
+data/raw/live/
+
+__pycache__/
+*.pyc
+.venv/
+.env
+.DS_Store

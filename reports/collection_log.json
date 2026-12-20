@@ -1,0 +1,31 @@
+{
+  "started_at": "2026-12-20T19:23:49+0200",
+  "finished_at": "2026-12-20T19:23:49+0200",
+  "keywords": [
+    "data analyst",
+    "business intelligence",
+    "bi analyst",
+    "data engineer",
+    "analytics engineer",
+    "power bi",
+    "data scientist"
+  ],
+  "sources": [
+    {
+      "source": "wuzzuf",
+      "status": "blocked",
+      "postings_collected": 0,
+      "http_requests": 1,
+      "note": "wuzzuf blocked the request (status=403): just a moment"
+    },
+    {
+      "source": "bayt",
+      "status": "robots_unavailable",
+      "postings_collected": 0,
+      "http_requests": 0,
+      "note": "robots.txt returned HTTP 403; skipped https://www.bayt.com/en/egypt/jobs/?q=data+analyst without requesting it"
+    }
+  ],
+  "postings_collected": 0,
+  "policy": "robots.txt checked before every request; 4s+ delay between requests; blocks are logged and never bypassed."
+}
